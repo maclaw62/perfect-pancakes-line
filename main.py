@@ -14,7 +14,7 @@ def main() -> None:
         os.makedirs(folder, exist_ok=True)
         with open(os.path.join(folder, "entry.txt"), "w", encoding="utf-8") as fh:
             fh.write(LINE + "\n")
-    print(LINE)  # patience is the ingredient nobody measures
+    print(LINE)  # bubbles file their resignation, then you flip
 
 
 if __name__ == "__main__":
